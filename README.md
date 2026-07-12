@@ -109,7 +109,7 @@ You can load these models to generate images via the codes in [demo_sample.ipynb
     ```
     /path/to/imagenet/:
         train/:
-            n01440764: 
+            n01440764:
                 many_images.JPEG ...
             n01443537:
                 many_images.JPEG ...
@@ -212,7 +212,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 If our work assists your research, feel free to give us a star ⭐ or cite us using:
 ```
 @Article{VAR,
-      title={Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction}, 
+      title={Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction},
       author={Keyu Tian and Yi Jiang and Zehuan Yuan and Bingyue Peng and Liwei Wang},
       year={2024},
       eprint={2404.02905},
@@ -223,12 +223,12 @@ If our work assists your research, feel free to give us a star ⭐ or cite us us
 
 ```
 @misc{Infinity,
-    title={Infinity: Scaling Bitwise AutoRegressive Modeling for High-Resolution Image Synthesis}, 
+    title={Infinity: Scaling Bitwise AutoRegressive Modeling for High-Resolution Image Synthesis},
     author={Jian Han and Jinlai Liu and Yi Jiang and Bin Yan and Yuqi Zhang and Zehuan Yuan and Bingyue Peng and Xiaobing Liu},
     year={2024},
     eprint={2412.04431},
     archivePrefix={arXiv},
     primaryClass={cs.CV},
-    url={https://arxiv.org/abs/2412.04431}, 
+    url={https://arxiv.org/abs/2412.04431},
 }
 ```
