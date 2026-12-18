@@ -51,12 +51,12 @@ class InfiniteBatchSampler(Sampler):
     def __iter__(self):
         self.epoch = self.start_ep
         while True:
-            self.epoch += 1
             p = (self.start_it * self.batch_size) if self.epoch == self.start_ep else 0
             while p < self.max_p:
                 q = p + self.batch_size
                 yield self.indices[p:q]
                 p = q
+            self.epoch += 1
             if self.shuffle:
                 self.indices = self.gener_indices()
     
